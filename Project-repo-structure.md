@@ -77,6 +77,7 @@ project/
 ├── .gitignore
 ├── .gitmodules
 ├── .htaccess
+├── favicon.ico
 ├── humans.txt
 ├── robots.txt
 ├── index.php
