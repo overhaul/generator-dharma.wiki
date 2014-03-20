@@ -1,11 +1,11 @@
 ```
 project/
 ├── content/
-|   ├── uploads/
+|   ├── uploads/ <-- symlink to /shared/ folder
 │   ├── mu-plugins/
 │   └── themes/
 │       └── theme-name/
-│           ├── assets/
+│           ├── assets/ <-- ignore this folder/contents, compiled during build proc
 │           │   ├── fonts/
 │           │   ├── images/
 │           │   ├── scripts/
@@ -41,7 +41,7 @@ project/
 │           │       ├── editor-style.scss
 │           │       ├── shame.scss
 │           │       └── style.scss
-│           ├── vendor/
+│           ├── vendor/ <-- ignore this folder's contents, used for bower components
 │           ├── templates/
 │           |   ├── partials/
 │           |   |   ├── content-page.php
@@ -53,7 +53,7 @@ project/
 │           ├── .bowerrc
 │           ├── .jshintrc
 │           ├── bower.json
-│           ├── gruntfile.js
+│           ├── gruntfile.js <-- maybe switch to gulp?
 │           ├── package.json
 │           ├── 404.php
 │           ├── archive.php
@@ -72,9 +72,10 @@ project/
 ├── shared/
 |   └── content/
 |       └── uploads/
-├── wp/
+├── wp/ <-- submodule
 ├── .editorconfig
 ├── .gitignore
+├── .gitmodules
 ├── .htaccess
 ├── humans.txt
 ├── robots.txt
@@ -83,4 +84,4 @@ project/
 └── wp-config.php
 ```
 
-These are the files and folders.
+These are the files and folders needed by default.
