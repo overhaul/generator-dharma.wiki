@@ -1,3 +1,4 @@
+```
 project/
 ├── content/
 │   └── themes/
@@ -16,3 +17,6 @@ project/
 ├── .gitignore
 ├── .htaccess
 └── wp-config.php
+```
+
+These are the files and folders.
