@@ -21,6 +21,7 @@ project/
 │           |   ├── theme-helpers.php
 │           |   ├── theme-post-types.php
 │           |   └── theme-require-plugins.php
+│           ├── languages/ <-- optional
 │           ├── source/
 |           |   ├── scripts/
 |           |   |   └── main.js
