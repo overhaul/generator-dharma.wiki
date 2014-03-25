@@ -1,11 +1,11 @@
 ```
 project/
 ├── content/
-|   ├── uploads/ <-- symlink to /shared/ folder
+|   ├── uploads/  ← symlink to /shared/ folder
 │   ├── mu-plugins/
 │   └── themes/
 │       └── theme-name/
-│           ├── assets/ <-- ignore this folder/contents, compiled during build proc
+│           ├── assets/  ← ignore this folder/contents, compiled during build proc
 │           │   ├── fonts/
 │           │   ├── images/
 │           │   ├── scripts/
@@ -21,7 +21,7 @@ project/
 │           |   ├── theme-helpers.php
 │           |   ├── theme-post-types.php
 │           |   └── theme-require-plugins.php
-│           ├── languages/ <-- optional
+│           ├── languages/  ← optional
 │           ├── source/
 |           |   ├── scripts/
 |           |   |   └── main.js
@@ -42,7 +42,7 @@ project/
 │           │       ├── editor-style.scss
 │           │       ├── shame.scss
 │           │       └── style.scss
-│           ├── vendor/ <-- ignore this folder's contents, used for bower components
+│           ├── vendor/  ← ignore this folder's contents, used for bower components
 │           ├── templates/
 │           |   ├── partials/
 │           |   |   ├── content-page.php
@@ -54,7 +54,7 @@ project/
 │           ├── .bowerrc
 │           ├── .jshintrc
 │           ├── bower.json
-│           ├── gruntfile.js <-- maybe switch to gulp?
+│           ├── gruntfile.js  ← maybe switch to gulp?
 │           ├── package.json
 │           ├── 404.php
 │           ├── archive.php
@@ -73,7 +73,7 @@ project/
 ├── shared/
 |   └── content/
 |       └── uploads/
-├── wp/ <-- submodule
+├── wp/  ← submodule
 ├── .editorconfig
 ├── .gitignore
 ├── .gitmodules
@@ -87,3 +87,56 @@ project/
 ```
 
 These are the files and folders needed by default.
+
+```
+│           ├── includes/
+│           |   ├── init.php
+│           |   ├── theme-functions.php
+│           |   ├── theme-helpers.php
+│           |   ├── theme-post-types.php
+│           |   └── theme-require-plugins.php
+```
+
+### `theme-functions.php`
+What standard functions do we use for every project?
+
+* theme-options
+
+
+### `gruntfile.js`
+Development automation and optimisation
+
+#### Compress images
+* grunt-contrib-imagemin
+* grunt-imageoptim
+
+#### Responsive images
+* grunt-responsive-images - use this along with Imager.js, <picture> or the picturefill polyfill.
+* grunt-clowncar
+
+#### Minify SVG
+* grunt-svgmin
+
+#### Generate spritesheets
+* grunt-spritesmith
+
+#### Convert images to .webp
+* grunt-webp
+
+#### Build SVG sprites
+* grunticon
+
+#### Combine media queries
+* grunt-combine-media-queries
+
+#### Minify JS
+* grunt-contrib-uglify
+
+#### RequireJS
+* grunt-requirejs
+
+
+### `bower.json`
+What Bower packages should be included by default?
+
+* modernizr
