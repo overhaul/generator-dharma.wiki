@@ -88,14 +88,6 @@ project/
 
 These are the files and folders needed by default.
 
-```
-│           ├── includes/
-│           |   ├── init.php
-│           |   ├── theme-functions.php
-│           |   ├── theme-helpers.php
-│           |   ├── theme-post-types.php
-│           |   └── theme-require-plugins.php
-```
 
 ### `theme-functions.php`
 What standard functions do we use for every project?
@@ -107,33 +99,33 @@ What standard functions do we use for every project?
 Development automation and optimisation
 
 #### Compress images
-* grunt-contrib-imagemin
-* grunt-imageoptim
+* [grunt-contrib-imagemin](https://github.com/gruntjs/grunt-contrib-imagemin)
+* [grunt-imageoptim](https://github.com/JamieMason/grunt-imageoptim)
 
 #### Responsive images
-* grunt-responsive-images - use this along with Imager.js, <picture> or the picturefill polyfill.
+* [grunt-responsive-images](https://github.com/andismith/grunt-responsive-images) - use this along with [Imager.js](https://github.com/BBC-News/Imager.js/), `<picture>` or the [picturefill polyfill](https://github.com/jansepar/picturefill).
 * grunt-clowncar
 
 #### Minify SVG
-* grunt-svgmin
+* [grunt-svgmin](https://github.com/sindresorhus/grunt-svgmin)
 
 #### Generate spritesheets
-* grunt-spritesmith
+* [grunt-spritesmith](https://www.npmjs.org/package/grunt-spritesmith)
 
 #### Convert images to .webp
-* grunt-webp
+* [grunt-webp](https://github.com/somerandomdude/grunt-webp)
 
 #### Build SVG sprites
-* grunticon
+* [grunticon](https://github.com/filamentgroup/grunticon)
 
 #### Combine media queries
-* grunt-combine-media-queries
+* [grunt-combine-media-queries](https://www.npmjs.org/package/grunt-combine-media-queries)
 
 #### Minify JS
-* grunt-contrib-uglify
+* [grunt-contrib-uglify](https://github.com/gruntjs/grunt-contrib-uglify)
 
 #### RequireJS
-* grunt-requirejs
+* [grunt-requirejs](https://github.com/asciidisco/grunt-requirejs)
 
 
 ### `bower.json`
