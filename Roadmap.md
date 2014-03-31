@@ -11,4 +11,5 @@
 
 ### Indeterminate future
 * Add support for Shopify project extension.
+* Add option/subgenerator to build a pattern library page.
 * Add support for multiple language translations if prompted.
