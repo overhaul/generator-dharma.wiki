@@ -7,6 +7,7 @@ Social interactions with a custom visual style, that expose a standard `button` 
 A full-width (sometimes with a `max-width`) section with either a proportional height or generous padding, containing a heading or small amount of text content, with a background image. The contained contain will usually be centered vertically as well as horizontally.
 
 #### Carousels
+**iDangerous:** What is their HTML structure?
 
 ### Other commonalities
 
