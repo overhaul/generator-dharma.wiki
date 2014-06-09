@@ -131,4 +131,9 @@ Development automation and optimisation
 ### `bower.json`
 What Bower packages should be included by default?
 
-* modernizr
+* CSS
+    * Normalize
+* JavaScript
+    * modernizr
+    * Magnific Popup
+    * FitVids
