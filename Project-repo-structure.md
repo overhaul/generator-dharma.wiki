@@ -136,4 +136,5 @@ What Bower packages should be included by default?
 * JavaScript
     * modernizr
     * Magnific Popup
+    * [Picturefill](https://github.com/jansepar/picturefill)
     * FitVids
