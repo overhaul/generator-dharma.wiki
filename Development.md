@@ -1,0 +1,1 @@
+Explain how the default build setup works.
