@@ -1,4 +1,4 @@
 * Starting Point
-** Functions
-** Styles
-** Development
+    * Functions
+    * Styles
+    * Development
