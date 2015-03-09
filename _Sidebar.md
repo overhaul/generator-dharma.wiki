@@ -1,4 +1,4 @@
-* [Starting Point](https://github.com/stormwarning/generator-dharma/wiki/Starting+Point)
-    * [Functions](https://github.com/stormwarning/generator-dharma/wiki/Functions)
-    * [Styles](https://github.com/stormwarning/generator-dharma/wiki/Styles)
-    * [Development](https://github.com/stormwarning/generator-dharma/wiki/Development)
+* [Starting Point](https://github.com/overhaul/generator-dharma/wiki/Starting+Point)
+    * [Functions](https://github.com/overhaul/generator-dharma/wiki/Functions)
+    * [Styles](https://github.com/overhaul/generator-dharma/wiki/Styles)
+    * [Development](https://github.com/overhaul/generator-dharma/wiki/Development)
